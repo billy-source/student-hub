@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudentHub|Dashboard</title>
+    <!--Google Fonts-->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link href="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="container">
+        <!--SIDEBAR-->
+        <aside class="sidebar">
+            <div class="logo">
+                Student<span>Hub</span>
+
+            </div>
+            <h4>Main Menu</h4>
+            <ul>
+                <li><a href="#" class="active">Dashboard</a></li>
+                <li><a href="#">My Courses</a></li>
+                <li><a href="#">Assignments</a></li>
+                <li><a href="#">Timetable</a></li>
+                <li><a href="#">My Profile</a></li>
+                <li><a href="#">Settings</a></li>
+            </ul>
+        </aside>
+        <!--MAIN CONTENT-->
+        <main class="main-content">
+          <!--TOPBAR--> 
+          <header class="topbar">
+            <h2>Dashboard</h2>
+            <div class="user">
+                Billy Kemboi
+            </div>
+          </header>
+          <section class="welcome">
+            <h1>Welcome back,Billy!</h1>
+            <p>
+                Manage your courses, assignments and academic activities
+                from one place.
+            </p>
+          </section> 
+          <section class="stats">
+            <div class="card">
+                <p>Registered Courses</p>
+                <h2>6</h2>
+            
+            </div>
+            <div class="card">
+                <p>Completed Assignments</p>
+                <h2>12</h2>
+            </div>
+            <div class="card">
+                <p>Upcoming Classes</p>
+                <h2>3</h2>
+            </div>
+          </section>
+          <section class="assignments">
+            <div class="section-title">
+                <h2>Recent Assignments</h2>
+                <a href="#">View All</a>
+
+            </div>
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Assignment</th>
+                            <th>Course</th>
+                            <th>Due Date</th>
+                            <th>Status</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>HTML Portfolio</td>
+                            <td>Web Development</td>
+                            <td>22 Dec 2026</td>
+                            <td>
+                                <span class="status pending">
+                                    Pending
+                                </span>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+          </section>
+        </main>
+        
+    </div>
+    
+</body>
+</html>
