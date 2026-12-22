@@ -192,4 +192,23 @@ td{
         flex-wrap:wrap;
         gap:5px;
     }
+    .sidebar li{
+        margin-bottom:10px;
+    }
+    .main-content{
+        padding:20px;
+    }
+    .topbar{
+        gap:15px;
+        flex-wrap:wrap;
+    }
+    .welcome h1{
+        font-size:22px;
+    }
+
+}
+@media (max-width:450px){
+    .stats{
+        grid-template-columns:1fr;
+    }
 }
